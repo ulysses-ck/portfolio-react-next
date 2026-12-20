@@ -156,12 +156,6 @@ div[class*="border"] {
 
 /* ---------- Utilities ---------- */
 
-/* Tailwind v4 removed auto-centering from `container`; restore it so every
-   section's content is centered and spans the full container width. */
-@utility container {
-  margin-inline: auto;
-}
-
 .text-gradient {
   background: var(--gradient-text);
   -webkit-background-clip: text;
