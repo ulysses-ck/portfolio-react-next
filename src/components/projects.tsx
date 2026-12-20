@@ -4,171 +4,30 @@ import { motion } from "framer-motion";
 import { ExternalLink, Layers } from "lucide-react";
 import Image from "next/image";
 import { useTranslations } from "next-intl";
-import angularBmiImage from "@/assets/angular-bmi-calculator.png";
-import angularBudgetImage from "@/assets/angular-budget.png";
-import angularCreditCardImage from "@/assets/angular-credit-card.png";
-import angularSearchImage from "@/assets/angular-images.png";
-
-import angularTodoImage from "@/assets/angular-todo.png";
 import carlasfoodImage from "@/assets/carlasfood.png";
-import dictappImage from "@/assets/dictapp.png";
-import dictionaryAppImage from "@/assets/dictionary-app.png";
 import reactExpressDymamoDBImage from "@/assets/react-express-dynamodb.png";
-import timeTrackingDashboardImage from "@/assets/time-tracking-dashboard.png";
+import signageproImage from "@/assets/signagepro.png";
 import unboredImage from "@/assets/unbored.png";
+import valheimRecipesImage from "@/assets/valheim-recipes.png";
 import { GithubIcon } from "@/components/icons";
 
 export const projects = [
   {
-    id: "dictapp",
-    title: "Dictionary App",
-    image: dictappImage,
-    tags: ["React", "JavaScript", "HTML", "CSS", "Node.js", "Git", "Netlify"],
+    id: "signagepro",
+    title: "SignagePro",
+    image: signageproImage,
+    tags: ["Next.js", "SaaS", "Vercel"],
     featured: true,
-    publishUrl: "https://dictapp.netlify.app/",
+    publishUrl: "https://signagepro.vercel.app/",
     repoUrl: "",
   },
   {
-    id: "carlasfood",
-    title: "Carla's Food",
-    image: carlasfoodImage,
-    tags: ["Node.js", "Express.js", "JavaScript", "HTML", "CSS", "Pug", "Git"],
-    featured: false,
-    publishUrl: "",
-    repoUrl: "https://github.com/ulysses-ck/carlasfood",
-  },
-  {
-    id: "timeTracking",
-    title: "Time Tracking Dashboard",
-    image: timeTrackingDashboardImage,
-    tags: ["React", "JavaScript", "HTML", "CSS", "Node.js", "Vercel"],
+    id: "valheimRecipes",
+    title: "Valheim Recipes",
+    image: valheimRecipesImage,
+    tags: ["React", "Vite", "Tailwind CSS", "i18n", "Vercel"],
     featured: true,
-    publishUrl: "http://time-tracking-dashboard-roan.vercel.app/",
-    repoUrl: "",
-  },
-  {
-    id: "unbored",
-    title: "Unbored",
-    image: unboredImage,
-    tags: [
-      "Next.js",
-      "React",
-      "TypeScript",
-      "JavaScript",
-      "HTML",
-      "CSS",
-      "Node.js",
-      "Git",
-      "ESLint",
-      "Prettier",
-      "Netlify",
-    ],
-    featured: true,
-    publishUrl: "https://unbored.netlify.app/",
-    repoUrl: "",
-  },
-  {
-    id: "angularTodo",
-    title: "Angular Todo App",
-    image: angularTodoImage,
-    tags: [
-      "Angular",
-      "TypeScript",
-      "HTML",
-      "CSS",
-      "Tailwind CSS",
-      "Node.js",
-      "Git",
-      "Prettier",
-      "Netlify",
-    ],
-    featured: false,
-    publishUrl: "https://calm-llama-ae8039.netlify.app/",
-    repoUrl: "",
-  },
-  {
-    id: "angularBudget",
-    title: "Angular Budget",
-    image: angularBudgetImage,
-    tags: [
-      "Angular",
-      "TypeScript",
-      "HTML",
-      "CSS",
-      "Node.js",
-      "Git",
-      "Prettier",
-      "Vercel",
-    ],
-    featured: false,
-    publishUrl: "https://angular-budget-seven.vercel.app/",
-    repoUrl: "",
-  },
-  {
-    id: "angularBmi",
-    title: "Angular BMI Calculator",
-    image: angularBmiImage,
-    tags: [
-      "Angular",
-      "TypeScript",
-      "HTML",
-      "CSS",
-      "Tailwind CSS",
-      "Node.js",
-      "Git",
-      "Prettier",
-      "Netlify",
-    ],
-    featured: false,
-    publishUrl: "https://heartfelt-profiterole-ddaf4e.netlify.app/",
-    repoUrl: "",
-  },
-  {
-    id: "angularSearch",
-    title: "Angular Search Images",
-    image: angularSearchImage,
-    tags: [
-      "Angular",
-      "TypeScript",
-      "HTML",
-      "CSS",
-      "Node.js",
-      "Git",
-      "Prettier",
-      "Netlify",
-    ],
-    featured: false,
-    publishUrl: "https://angular-search-images.vercel.app/",
-    repoUrl: "",
-  },
-  {
-    id: "dictionaryVanilla",
-    title: "Dictionary App (Vanilla)",
-    image: dictionaryAppImage,
-    tags: ["JavaScript", "HTML", "CSS", "Git", "Netlify"],
-    featured: false,
-    publishUrl: "https://safjkib2pr.netlify.app/",
-    repoUrl: "",
-  },
-  {
-    id: "angularCreditCard",
-    title: "Angular Credit Card Manager",
-    image: angularCreditCardImage,
-    tags: [
-      "Angular",
-      "TypeScript",
-      "HTML",
-      "CSS",
-      "Tailwind CSS",
-      "Firebase",
-      "Node.js",
-      "Git",
-      "Prettier",
-      "Netlify",
-    ],
-    featured: false,
-    publishUrl:
-      "https://6481663a0da9322601e3bcf2--candid-douhua-47bd82.netlify.app/",
+    publishUrl: "https://valheim-recipes.vercel.app/",
     repoUrl: "",
   },
   {
@@ -191,6 +50,36 @@ export const projects = [
     featured: true,
     publishUrl: "",
     repoUrl: "https://github.com/ulysses-ck/express-react-dynamodb",
+  },
+  {
+    id: "unbored",
+    title: "Unbored",
+    image: unboredImage,
+    tags: [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "JavaScript",
+      "HTML",
+      "CSS",
+      "Node.js",
+      "Git",
+      "ESLint",
+      "Prettier",
+      "Netlify",
+    ],
+    featured: false,
+    publishUrl: "https://unbored.netlify.app/",
+    repoUrl: "",
+  },
+  {
+    id: "carlasfood",
+    title: "Carla's Food",
+    image: carlasfoodImage,
+    tags: ["Node.js", "Express.js", "JavaScript", "HTML", "CSS", "Pug", "Git"],
+    featured: false,
+    publishUrl: "",
+    repoUrl: "https://github.com/ulysses-ck/carlasfood",
   },
 ];
 

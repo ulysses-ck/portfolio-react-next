@@ -61,16 +61,10 @@
     "viewCode": "Ver código fuente",
     "viewLive": "Ver demo en vivo",
     "items": {
-      "dictapp": "Aplicación web de diccionario que obtiene definiciones y fonética de palabras desde una API externa.",
+      "signagepro": "SaaS de cartelería digital para agencias: gestioná las pantallas de cada cliente, subí contenido, armá carruseles y publicá en todas las TVs desde un solo panel.",
+      "valheimRecipes": "Compañero de fabricación creado para la comunidad de jugadores de Valheim: recorré todas las recetas por bioma, seguí grafos de ingredientes y calculá los materiales exactos para cada nivel de mejora.",
       "carlasfood": "Aplicación web de menú para restaurante construida con Express y plantillas Pug.",
-      "timeTracking": "Dashboard para registrar el tiempo dedicado a diferentes actividades con reportes dinámicos.",
       "unbored": "App de sugerencias de actividades que ayuda a los usuarios a encontrar qué hacer cuando se aburren.",
-      "angularTodo": "Aplicación de gestión de tareas construida con Angular y Tailwind CSS.",
-      "angularBudget": "Aplicación web de gestión de presupuesto construida con Angular.",
-      "angularBmi": "Calculadora de IMC construida con Angular y Tailwind CSS.",
-      "angularSearch": "Aplicación de búsqueda de imágenes usando Angular y APIs de imágenes externas.",
-      "dictionaryVanilla": "Aplicación de diccionario simple construida con JavaScript vanilla.",
-      "angularCreditCard": "Aplicación de gestión de tarjetas de crédito con integración a Firebase.",
       "reactExpressDynamo": "Aplicación fullstack usando React, Express y DynamoDB alojada en AWS."
     }
   },
